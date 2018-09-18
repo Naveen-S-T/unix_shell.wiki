@@ -1,4 +1,3 @@
-![](https://github.com/Naveen-S-T/unix_shell/blob/master/Screenshot%20from%202018-09-18%2022-20-20.png)
 Welcome to the unix_shell wiki!
 NAME
        lessecho - expand metacharacters
